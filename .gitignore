@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+shared_domain_locks/
+
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+homepage_texts.csv
+pending_sites.csv
+
+crawler_export/20261206_074037_e7b076/
+
+partA.pdf
